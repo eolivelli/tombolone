@@ -6,7 +6,7 @@
 
     <groupId>it.tombolone</groupId>
     <artifactId>tombolone</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.0-SNAPSHOT</version>
     <packaging>jar</packaging>
     <name>Tombolone</name>
 
@@ -55,6 +55,62 @@
                         </manifest>
                     </archive>
                 </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>build-helper-maven-plugin</artifactId>
+                <version>3.6.0</version>
+                <executions>
+                    <execution>
+                        <!-- parsedVersion.* serve per la versione numerica dell'exe -->
+                        <id>parse-version</id>
+                        <goals>
+                            <goal>parse-version</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <!-- Eseguibile Windows (senza installer): richiede Java 21 installato -->
+                <groupId>com.akathist.maven.plugins.launch4j</groupId>
+                <artifactId>launch4j-maven-plugin</artifactId>
+                <version>2.7.0</version>
+                <executions>
+                    <execution>
+                        <id>windows-exe</id>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>launch4j</goal>
+                        </goals>
+                        <configuration>
+                            <headerType>gui</headerType>
+                            <outfile>${project.build.directory}/${project.artifactId}-${project.version}.exe</outfile>
+                            <jar>${project.build.directory}/${project.build.finalName}.jar</jar>
+                            <errTitle>Tombolone</errTitle>
+                            <downloadUrl>https://adoptium.net/it/temurin/releases/?version=21</downloadUrl>
+                            <jre>
+                                <minVersion>21</minVersion>
+                                <path>%JAVA_HOME%;%PATH%</path>
+                            </jre>
+                            <messages>
+                                <jreNotFoundErr>Per avviare Tombolone serve Java 21 o successivo.</jreNotFoundErr>
+                                <jreVersionErr>Per avviare Tombolone serve Java 21 o successivo.</jreVersionErr>
+                                <launcherErr>Impossibile avviare Tombolone.</launcherErr>
+                            </messages>
+                            <versionInfo>
+                                <fileVersion>${parsedVersion.majorVersion}.${parsedVersion.minorVersion}.${parsedVersion.incrementalVersion}.0</fileVersion>
+                                <txtFileVersion>${project.version}</txtFileVersion>
+                                <fileDescription>Tombolone</fileDescription>
+                                <productVersion>${parsedVersion.majorVersion}.${parsedVersion.minorVersion}.${parsedVersion.incrementalVersion}.0</productVersion>
+                                <txtProductVersion>${project.version}</txtProductVersion>
+                                <productName>Tombolone</productName>
+                                <internalName>tombolone</internalName>
+                                <originalFilename>tombolone.exe</originalFilename>
+                                <copyright>Apache License 2.0</copyright>
+                            </versionInfo>
+                        </configuration>
+                    </execution>
+                </executions>
             </plugin>
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
