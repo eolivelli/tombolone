@@ -166,7 +166,6 @@ public final class Tombolone extends JFrame {
         if (animazione != null || estrazione.finita()) {
             return;
         }
-        int numero = estrazione.estrai();
         estraiButton.setEnabled(false);
         annullaButton.setEnabled(false);
         long inizio = System.currentTimeMillis();
@@ -175,6 +174,8 @@ public final class Tombolone extends JFrame {
             if (System.currentTimeMillis() - inizio >= DURATA_ANIMAZIONE_MS) {
                 ((Timer) e.getSource()).stop();
                 animazione = null;
+                // Il numero viene estratto solo a fine animazione, così il tabellone non lo anticipa.
+                estrazione.estrai();
                 aggiorna();
             } else {
                 numeroGrande.mostraRotazione(1 + random.nextInt(Estrazione.MAX));
