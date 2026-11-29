@@ -6,6 +6,8 @@ Tabellone per la tombola, pensato per essere proiettato in una stanza con bambin
 - Il numero estratto viene mostrato in grande con la sua voce della Smorfia napoletana
 - Barra in basso con gli ultimi numeri estratti
 
+![Tombolone](docs/screenshot.png)
+
 ## Avvio
 
 Richiede JDK 21 e Maven.
