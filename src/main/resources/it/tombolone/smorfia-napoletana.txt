@@ -1,0 +1,92 @@
+# Smorfia napoletana (alcune voci adattate per i bambini).
+# Formato: numero|dialetto|italiano
+1|L'Italia|L'Italia
+2|'A piccerella|La bambina
+3|'A jatta|La gatta
+4|'O puorco|Il maiale
+5|'A mano|La mano
+6|Chella ca guarda 'nterra|Quella che guarda a terra
+7|'O vasetto|Il vasetto
+8|'A Maronna|La Madonna
+9|'A figliata|I figli
+10|'E fasule|I fagioli
+11|'E suricille|I topolini
+12|'O surdato|Il soldato
+13|Sant'Antonio|Sant'Antonio
+14|'O 'mbriaco|L'ubriaco
+15|'O guaglione|Il ragazzo
+16|'O culo|Il sedere
+17|'A disgrazia|La disgrazia
+18|'O sanghe|Il sangue
+19|'A resata|La risata
+20|'A festa|La festa
+21|'A ballerina|La ballerina
+22|'O pazzo|Il pazzo
+23|'O scemo|Lo scemo
+24|'E gguardie|Le guardie
+25|Natale|Natale
+26|Nanninella|La piccola Anna
+27|'O cantero|Il vaso da notte
+28|'A nutrice|La balia
+29|'O pate d''e criature|Il papà dei bambini
+30|'O tenente|Il tenente
+31|'O padrone 'e casa|Il padrone di casa
+32|'O capitone|Il capitone
+33|Ll'anne 'e Cristo|Gli anni di Cristo
+34|'A capa|La testa
+35|L'aucelluzzo|L'uccellino
+36|'E castagnelle|Le nacchere
+37|'O monaco|Il frate
+38|'E mazzate|Le botte
+39|'A funa|La corda
+40|'A noia|La noia
+41|'O curtiello|Il coltello
+42|'O ccafè|Il caffè
+43|'A femmena 'ncopp' 'o balcone|La donna al balcone
+44|'E ccancelle|La prigione
+45|'O vino bbuono|Il vino buono
+46|'E denare|I soldi
+47|'O muorto|Il morto
+48|'O muorto che parla|Il morto che parla
+49|'O piezzo 'e carne|Il pezzo di carne
+50|'O ppane|Il pane
+51|'O ciardino|Il giardino
+52|'A mamma|La mamma
+53|'O viecchio|Il vecchio
+54|'O cappiello|Il cappello
+55|'A museca|La musica
+56|'A caruta|La caduta
+57|'O scartellato|Il gobbo
+58|'O paccotto|Il pacco
+59|'E pile|I peli
+60|Se lamenta|Si lamenta
+61|'O cacciatore|Il cacciatore
+62|'O brigante|Il brigante
+63|'A sposa|La sposa
+64|'A sciammeria|La giacca
+65|'O chianto|Il pianto
+66|'E ddoje zetelle|Le due zitelle
+67|'O totaro dint' 'a chitarra|Il totano nella chitarra
+68|'A zuppa cotta|La zuppa cotta
+69|Sott' e 'ncoppa|Sottosopra
+70|'O palazzo|Il palazzo
+71|L'ommo cattivo|L'uomo cattivo
+72|'A maraviglia|La meraviglia
+73|'O spitale|L'ospedale
+74|'A rotta|La grotta
+75|Pullecenella|Pulcinella
+76|'A funtana|La fontana
+77|'E diavule|I diavoli
+78|'A bella figliola|La bella ragazza
+79|'O mariuolo|Il ladro
+80|'A vocca|La bocca
+81|'E sciure|I fiori
+82|'A tavula 'mbandita|La tavola imbandita
+83|'O maletiempo|Il maltempo
+84|'A cchiesa|La chiesa
+85|Ll'aneme 'o priatorio|Le anime del purgatorio
+86|'A puteca|Il negozio
+87|'E perucchie|I pidocchi
+88|'E casecavalle|I caciocavalli
+89|'A vecchia|La vecchia
+90|'A paura|La paura

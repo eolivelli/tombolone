@@ -39,8 +39,11 @@ class EstrazioneTest {
 
     @Test
     void smorfiaCompleta() {
-        for (int i = 1; i <= 90; i++) {
-            assertNotNull(Smorfia.voce(i));
+        for (Smorfia smorfia : Smorfia.values()) {
+            for (int i = 1; i <= 90; i++) {
+                assertNotNull(smorfia.voce(i).dialetto());
+                assertNotNull(smorfia.voce(i).italiano());
+            }
         }
     }
 }

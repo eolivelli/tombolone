@@ -1,0 +1,94 @@
+# Smorfia romagnola.
+# Le voci 23 (e' pataca), 36 (e' sburòn) e 90 (la paura) sono della tradizione romagnola
+# (Il Resto del Carlino, Cesena); le altre sono traduzioni in dialetto della smorfia napoletana.
+# Formato: numero|dialetto|italiano
+1|L'Itàlia|L'Italia
+2|La burdèla|La bambina
+3|La gata|La gatta
+4|E' pôrc|Il maiale
+5|La mân|La mano
+6|Cla ch'la guêrda in tëra|Quella che guarda a terra
+7|E' vasèt|Il vasetto
+8|La Madòna|La Madonna
+9|I fiôl|I figli
+10|I fasul|I fagioli
+11|I surghìn|I topolini
+12|E' suldê|Il soldato
+13|Sant'Antòni|Sant'Antonio
+14|L'imbariêg|L'ubriaco
+15|E' burdèl|Il ragazzo
+16|E' cul|Il sedere
+17|La disgrâzia|La disgrazia
+18|E' sângv|Il sangue
+19|La ridêda|La risata
+20|La fësta|La festa
+21|La balarèna|La ballerina
+22|E' mat|Il matto
+23|E' pataca|Il pataca
+24|Al guêrdi|Le guardie
+25|Nadêl|Natale
+26|L'Anina|La piccola Anna
+27|E' vês da nòt|Il vaso da notte
+28|La bêlia|La balia
+29|E' bab di burdèl|Il papà dei bambini
+30|E' tenènt|Il tenente
+31|E' padrôn ad cà|Il padrone di casa
+32|E' capitôn|Il capitone
+33|J'an ad Crést|Gli anni di Cristo
+34|La tësta|La testa
+35|L'uslèn|L'uccellino
+36|E' sburòn|Lo sbruffone
+37|E' frê|Il frate
+38|Al bòt|Le botte
+39|La corda|La corda
+40|La nòja|La noia
+41|E' curtèl|Il coltello
+42|E' cafè|Il caffè
+43|La dòna a e' balcôn|La donna al balcone
+44|La parsòn|La prigione
+45|E' vèn bòn|Il vino buono
+46|I bajòch|I soldi
+47|E' mórt|Il morto
+48|E' mórt ch'e' parla|Il morto che parla
+49|E' tòc ad chêrna|Il pezzo di carne
+50|E' pân|Il pane
+51|E' giardèn|Il giardino
+52|La mâma|La mamma
+53|E' vèc|Il vecchio
+54|E' capël|Il cappello
+55|La mùsica|La musica
+56|La caschêda|La caduta
+57|E' gòb|Il gobbo
+58|E' pach|Il pacco
+59|I pél|I peli
+60|U s'lamenta|Si lamenta
+61|E' cazadór|Il cacciatore
+62|E' brigânt|Il brigante
+63|La spósa|La sposa
+64|La giaca|La giacca
+65|E' piânt|Il pianto
+66|Al dò zitëli|Le due zitelle
+67|E' tòtan int la chitàra|Il totano nella chitarra
+68|La mnëstra cöta|La zuppa cotta
+69|Sotsóra|Sottosopra
+70|E' palàz|Il palazzo
+71|L'òman catìv|L'uomo cattivo
+72|La maravéja|La meraviglia
+73|L'uspdêl|L'ospedale
+74|La gròta|La grotta
+75|Pulcinëla|Pulcinella
+76|La funtâna|La fontana
+77|I diêvul|I diavoli
+78|La bëla burdëla|La bella ragazza
+79|E' lêdar|Il ladro
+80|La bòca|La bocca
+81|I fiùr|I fiori
+82|La têvla parêda|La tavola imbandita
+83|E' brut temp|Il maltempo
+84|La cìśa|La chiesa
+85|Agl'ânum de' purgatori|Le anime del purgatorio
+86|La butéga|Il negozio
+87|I pdòc|I pidocchi
+88|I furmàj|I formaggi
+89|La vècia|La vecchia
+90|La paura|La paura

@@ -18,8 +18,10 @@ import java.util.Random;
 import javax.swing.AbstractAction;
 import javax.swing.BorderFactory;
 import javax.swing.JButton;
+import javax.swing.JComboBox;
 import javax.swing.JComponent;
 import javax.swing.JFrame;
+import javax.swing.JLabel;
 import javax.swing.JOptionPane;
 import javax.swing.JPanel;
 import javax.swing.KeyStroke;
@@ -52,6 +54,7 @@ public final class Tombolone extends JFrame {
     private final JButton annullaButton;
     private Timer animazione;
     private boolean pulsa;
+    private Smorfia smorfia = Smorfia.NAPOLETANA;
 
     public Tombolone(int ultimiN) {
         super("Tombolone");
@@ -80,7 +83,7 @@ public final class Tombolone extends JFrame {
         JPanel comandi = new JPanel(new BorderLayout(0, 12));
         comandi.setOpaque(false);
         comandi.add(estraiButton, BorderLayout.CENTER);
-        comandi.add(secondari, BorderLayout.SOUTH);
+        comandi.add(sotto(secondari), BorderLayout.SOUTH);
         estraiButton.setPreferredSize(new Dimension(100, 130));
         secondari.setPreferredSize(new Dimension(100, 60));
 
@@ -125,6 +128,32 @@ public final class Tombolone extends JFrame {
         setSize(1280, 800);
         setLocationRelativeTo(null);
         setExtendedState(MAXIMIZED_BOTH);
+    }
+
+    /** Bottoni secondari e, sotto, il selettore della smorfia. */
+    private JPanel sotto(JPanel secondari) {
+        JComboBox<Smorfia> selettore = new JComboBox<>(Smorfia.values());
+        selettore.setSelectedItem(smorfia);
+        selettore.setFocusable(false); // SPAZIO deve sempre estrarre
+        selettore.setFont(new Font(FONT, Font.BOLD, 20));
+        selettore.addActionListener(e -> {
+            smorfia = (Smorfia) selettore.getSelectedItem();
+            numeroGrande.repaint();
+        });
+        JLabel etichetta = new JLabel("Smorfia:");
+        etichetta.setFont(new Font(FONT, Font.BOLD, 20));
+        etichetta.setForeground(BIANCO);
+
+        JPanel riga = new JPanel(new BorderLayout(12, 0));
+        riga.setOpaque(false);
+        riga.add(etichetta, BorderLayout.WEST);
+        riga.add(selettore, BorderLayout.CENTER);
+
+        JPanel pannello = new JPanel(new BorderLayout(0, 12));
+        pannello.setOpaque(false);
+        pannello.add(secondari, BorderLayout.CENTER);
+        pannello.add(riga, BorderLayout.SOUTH);
+        return pannello;
     }
 
     private JButton bottone(String testo, Color colore, float scala) {
@@ -400,11 +429,11 @@ public final class Tombolone extends JFrame {
                 g2.setColor(ESTRATTO);
                 disegnaCentrato(g2, "Estrazione in corso...", cx, yTesto + altezzaTesto / 3, larghezza);
             } else if (numero > 0) {
-                Smorfia.Voce voce = Smorfia.voce(numero);
+                Smorfia.Voce voce = smorfia.voce(numero);
                 int dimNap = altezzaTesto / 3;
-                int fine = disegnaParagrafo(g2, voce.napoletano(), new Font(FONT, Font.BOLD, dimNap),
+                int fine = disegnaParagrafo(g2, voce.dialetto(), new Font(FONT, Font.BOLD, dimNap),
                         ESTRATTO, cx, yTesto, larghezza, altezzaTesto * 0.6);
-                if (!voce.napoletano().equals(voce.italiano())) {
+                if (!voce.dialetto().equals(voce.italiano())) {
                     disegnaParagrafo(g2, "(" + voce.italiano() + ")", new Font(FONT, Font.ITALIC, dimNap * 3 / 4),
                             BIANCO, cx, fine + 6, larghezza, yTesto + altezzaTesto - fine);
                 }

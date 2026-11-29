@@ -3,10 +3,16 @@
 Tabellone per la tombola, pensato per essere proiettato in una stanza con bambini.
 
 - Tabellone con i 90 numeri (9 righe da 10, divise nelle 6 cartelle tradizionali)
-- Il numero estratto viene mostrato in grande con la sua voce della Smorfia napoletana
+- Il numero estratto viene mostrato in grande con la sua voce della Smorfia, napoletana o romagnola (si sceglie dal selettore)
 - Barra in basso con gli ultimi numeri estratti
 
 ![Tombolone](docs/screenshot.png)
+
+## Smorfia
+
+Le voci sono nei file `src/main/resources/it/tombolone/smorfia-*.txt` (formato `numero|dialetto|italiano`).
+Nella smorfia romagnola solo il 23 (e' pataca), il 36 (e' sburòn) e il 90 (la paura) vengono dalla tradizione;
+le altre voci sono traduzioni in dialetto della smorfia napoletana: correzioni benvenute!
 
 ## Avvio
 
